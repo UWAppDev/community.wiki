@@ -1,4 +1,4 @@
-# Directory
+## Community
 
 - [Home](https://github.com/UWAppDev/community/wiki)
 
