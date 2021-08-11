@@ -1,6 +1,6 @@
 To make sure we deliver impactful results in a timely manager, the Board of UWAppDev uses [organization project boards](https://github.com/orgs/UWAppDev/projects?type=beta) to keep track of tasks. For example, [Sprint](https://github.com/orgs/UWAppDev/projects/4/views/7) is for general RSO management. One Board Member serves as the "Task Manager" and is in charge of overseeing the project boards.
 
-## Fields
+## Fields Explained
 
 For each task, there are some additional info that assists the Task Manager and the team reach the finish line.
 
@@ -27,7 +27,7 @@ For each task, the Assignee should research and determine the estimated **story 
 
 In general, milestones corresponds to each academic quarter, and all tasks in a milestone are due before the end of that quarter. Cycles represent 2-week windows within each quarter and starts the day after a Board meeting.
 
-The Task Manager and the Assignee should discuss and set the Priority, Milestone, and Cycle of `Epic` tasks. If there's a hard deadline for a task, the `Due` date should also be set and the Task Manager should ensure the task is completed before the due date. 
+The Task Manager and the Assignee should discuss and set the Priority, Milestone, and Cycle of `Epic` tasks. If there's a hard deadline for a task, the Due date should also be set and the Task Manager should ensure the task is completed before.
 
 The Assignee may set these 4 fields for the child tasks as they see fit.
 
