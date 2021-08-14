@@ -2,13 +2,13 @@ To make sure we deliver impactful results in a timely manager, the Board of UWAp
 
 ## Fields Explained
 
-For each task, there are some additional info that assists the Task Manager and the team reach the finish line.
+For each task, there is some additional info that assists the Task Manager and the team reach the finish line.
 
 ### Assignee, Status
 
 A task is created and assigned to an assignee in charge of/leading completing a task. The Assignee should update the Status of the task to accurately reflect the current progress.
 
-Each task should generally be broken done into many small and actionable parts. The original task is the `Epic` and should have a TODO list linking to its child tasks. See https://github.com/UWAppDev/Board/issues/12 for an example.
+Each task should generally be broken down into many small and actionable parts. The original task is the `Epic` and should have a TODO list linking to its child tasks. See https://github.com/UWAppDev/Board/issues/12 for an example.
 
 ### Estimate
 
@@ -17,15 +17,17 @@ For each task, the Assignee should research and determine the estimated **story 
 |Story Point|Usage|
 |:--:|--|
 |0|Reserved for `Epic`s, as they serve as the parent of many smaller tasks and there's no action required.|
-|1|A very simple task, require little to no effort.|
+|1|A very simple task, requires little to no effort.|
 |2|A task that requires some effort, usually completable within a day.|
 |3|A task that may take a day or more (factor in your other usual activities, school work etc.).|
-|5|Require a few (3~5) days of effort and significant amount of work.|
+|5|Require a few (3~5) days of effort and a significant amount of work.|
 |8|Has a lot of uncertainty, and in general should be divided into smaller, more actionable tasks after investigation.|
+
+> The recommended story point total is ~20 per person per cycle.
 
 ### Milestone, Priority, Due, Cycle
 
-In general, milestones corresponds to each academic quarter, and all tasks in a milestone are due before the end of that quarter. Cycles represent 2-week windows within each quarter and starts the day after a Board meeting.
+In general, milestones correspond to each academic quarter, and all tasks in a milestone are due before the end of that quarter. Cycles represent 2-week windows within each quarter and start the day after a Board meeting.
 
 The Task Manager and the Assignee should discuss and set the Priority, Milestone, and Cycle of `Epic` tasks. If there's a hard deadline for a task, the Due date should also be set and the Task Manager should ensure the task is completed before.
 
