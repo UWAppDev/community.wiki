@@ -19,7 +19,7 @@ We are looking for additional Board Members that can help us with:
       - Documenting everything, including Board meetings
    - Leading Swift Student Challenge Study Group
    - Leading DocC Utils Project
-   - Leading iOS group project
+   - Co-leading iOS group project
    - Co-leading iOS/SwiftUI tutorial series
 - @Lucas-ZX-W
    - Ensuring members have access to (Apple) app dev resources
@@ -34,6 +34,7 @@ We are looking for additional Board Members that can help us with:
    - Maintains Google Calendar for public events
    - Co-leading website design, development, and maintenance
 - @xinyixiang
+   - Co-leading iOS group project
    - Co-leading iOS/SwiftUI tutorial series
    - Co-leading website design, development, and maintenance
    - Assisting Swift Student Challenge Study Group
