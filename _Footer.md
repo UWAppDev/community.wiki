@@ -1,1 +1,1 @@
-Est. 2019 [at UW Seattle](https://huskylink.washington.edu/organization/appdev) | [Website](https://uwapp.dev) | [Made by us](https://uwdev.app) | [Discord](https://uwapp.dev/discord)
+Est. 2019 [at UW Seattle](https://huskylink.washington.edu/organization/appdev) | [Discord](https://uwapp.dev/discord) | [Website](https://uwapp.dev) | [Made by us](https://uwdev.app)
