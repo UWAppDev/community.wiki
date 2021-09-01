@@ -6,6 +6,7 @@ We are looking for additional Board Members that can help us with:
 
 - Accounting/finances/fund raising
 - Community engagement/management
+- Photography/event recording/media editing
 - Collaborating with class instructors/other clubs
 
 <# TODO: How to apply #>
