@@ -43,8 +43,12 @@ We are looking for additional Board Members that can help us with:
    - Leading Android group project
    - Leading collaboration with CodePath instructors at UW for Android course
 
-## Previous Years
 
+### Responsibilities and Expectations
+
+- TBD
+
+## Previous Years
 
 ### 2020 - 2021
 
