@@ -1,18 +1,5 @@
 > The lists are case-insensitively sorted alphabetically by GitHub handle.
 
-## Join Us!
-
-We are looking for additional Board Members that can help us with:
-
-- Accounting/finances/fund raising
-- Community engagement/management
-- Photography/event recording/media editing
-- Collaborating with class instructors/other clubs
-
-<# TODO: How to apply #>
-
-## 2021 - 2022 
-
 - @ApolloZhu
    - Task Manager/Activity Monitor
       - Maintains Google Calendar for Board events
@@ -43,12 +30,25 @@ We are looking for additional Board Members that can help us with:
    - Leading Android group project
    - Leading collaboration with CodePath instructors at UW for Android course
 
+## Join Us!
 
-### Responsibilities and Expectations
+We are looking for additional Board Members that can help us with:
 
-- TBD
+- Accounting/finances/fund raising
+- Community engagement/management
+- Photography/event recording/media editing
+- Collaborating with class instructors/other clubs
 
-## Previous Years
+<# TODO: How to apply #>
+
+## Responsibilities and Expectations
+
+- <# TODO: TBD #>
+
+---
+
+<details>
+<summary>Previous Board Members</summary>
 
 ### 2020 - 2021
 
@@ -57,3 +57,5 @@ We are looking for additional Board Members that can help us with:
 ### 2019 - 2020
 
 @ApolloZhu, @KevinKTong, @Lucas-ZX-W, @personalizedrefrigerator, @xinyixiang
+
+</details>
