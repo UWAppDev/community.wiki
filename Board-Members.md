@@ -1,11 +1,16 @@
 > The lists are case-insensitively sorted alphabetically by GitHub handle.
 
-## 2021 - 2022 
+## Join Us!
 
-```diff
-+ Join us!
-We are looking for additional Board Members! <# TODO: How to apply #>
-```
+We are looking for additional Board Members that can help us with:
+
+- Accounting/finances/fund raising
+- Community engagement/management
+- Collaborating with class instructors/other clubs
+
+<# TODO: How to apply #>
+
+## 2021 - 2022 
 
 - @ApolloZhu
    - Task Manager/Activity Monitor
