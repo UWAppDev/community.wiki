@@ -50,6 +50,8 @@ We are looking for additional Board Members that can help us with:
 <details>
 <summary>Previous Board Members</summary>
 
+## Previous Board Members by Academic Year
+
 ### 2020 - 2021
 
 @ApolloZhu, @fishycs, @Lucas-ZX-W, @personalizedrefrigerator, @SilliJelli, @xinyixiang, @zhinuoli
