@@ -1,14 +1,13 @@
 > The lists are case-insensitively sorted alphabetically by GitHub handle.
 
 - @ApolloZhu
-   - Task Manager/Activity Monitor
-      - Maintains Google Calendar for Board events
-      - Documenting everything, including Board meetings
+   - Task Manager
    - Leading Swift Student Challenge Study Group
    - Leading DocC Utils Project
    - Co-leading iOS group project
    - Co-leading iOS/SwiftUI tutorial series
 - @Lucas-ZX-W
+   - Activity Monitor
    - Ensuring members have access to (Apple) app dev resources
    - Co-leading FOSS/FLOSS special interest group
    - Assisting Swift Student Challenge Study Group
