@@ -45,12 +45,13 @@ The Task Manager and Activity Monitor are Board members responsible to ensure al
 
 #### Task Manager
 
-1. Process an ended Board meeting record within 24 hours
-   - Add tasks to the [Sprint](https://github.com/orgs/UWAppDev/projects/4) board
-   - Add unfinished discussion items from the previous Board meeting record to the next Board meeting agenda
+1. Add tasks resulted from an ended Board meeting to the [Sprint](https://github.com/orgs/UWAppDev/projects/4) board
+   - The earlier the better, and no later than 24 hours after the meeting ends
+   - Post in the Discord thread reminding other `@Board Members` to fill in missing fields
 2. Setup upcoming Board meeting
    - Maintain Google Calendar for Board events and meetings
       - Make and link the upcoming Board meeting agenda in the calendar invite
+      - Add unfinished discussion items from the previous Board meeting record to the next Board meeting agenda
    - Make a thread on Discord in `#board-general` channel for the upcoming Board meeting 
       - The initial message should include the date, time, duration, and location of the meeting
       - Thread title should be the meeting date in format `yyyy-MM-dd` (e.g. 2021-12-31 for December 31, 2021)
