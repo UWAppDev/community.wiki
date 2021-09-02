@@ -33,7 +33,7 @@
 
 We are looking for additional Board Members that can help us with:
 
-- Accounting/finances/fund raising
+- Accounting/finances/fundraising
 - Community engagement/management
 - Photography/event recording/media editing
 - Collaborating with class instructors/other clubs
@@ -42,29 +42,24 @@ We are looking for additional Board Members that can help us with:
 
 ## Responsibilities and Expectations
 
-To provide equal access of information to all, the Mobile Development Club shall refrain from actions and methods of broadcasts that unnecessarily exclude certain demographics or individuals from accessing information released and announced by the RSO
-(examples against this clause include but are not limited to making announcements solely to major and department-specific communication mailing-lists and other communication groups OR to explicitly state or
-conduct outreach in a fashion that suggests that the RSO is "exclusive to people in computing").
+To provide equal access of information to all, the Mobile Development Club shall refrain from actions and methods of broadcasts that unnecessarily exclude certain demographics or individuals from accessing information released and announced by the RSO (examples against this clause include but are not limited to making announcements solely to major and department-specific communication mailing-lists and other communication groups OR to explicitly state or conduct outreach in a fashion that suggests that the RSO is "exclusive to people in computing").
 
-To ensure that all are welcomed at the Mobile Development Club, the RSO shall maintain an open, free, and neutral stance on the freedom of expression. RSO meetings and gatherings are expected to follow the rough topics of discussion
-as outlined by the agenda and the material presented. However, no **forceful** attempts shall be made to restrict the will to express of any individual or entity present. 
+To ensure that all are welcomed at the Mobile Development Club, the RSO shall maintain an open, free, and neutral stance on the freedom of expression. RSO meetings and gatherings are expected to follow the rough topics of discussion as outlined by the agenda and the material presented. However, no **forceful** attempts shall be made to restrict the will to express of any individual or entity present. 
 
-## Task Manager Inheritance Hierarchy
+## Task Manager/Activity Monitor Rotation Schedule
 
-> For 21AU
+|Date|[Task Manager](https://github.com/UWAppDev/community/wiki/Board-Task-Management#task-manager)|[Activity Monitor](https://github.com/UWAppDev/community/wiki/Board-Task-Management#activity-monitor)|
+|--:|:--:|:--:|
+|2021/08/07 - 2021/09/01|@ApolloZhu|@ApolloZhu|
+|2021/09/02 - ??|@ApolloZhu|@Lucas-ZX-W|
 
-1. @ApolloZhu
-2. @Lucas-ZX-W
+### Upcoming
 
-> For 22WI
-
-3. @personalizedrefrigerator
-4. @SilliJelli
-
-> For 22SP
-
-5. @XinyiXiang
-6. @zhinuoli
+|Quarter|Task Manager/Activity Monitor Pair|
+|--:|--|
+|22AU|@ApolloZhu, @Lucas-ZX-W|
+|22WI|@personalizedrefrigerator, @SilliJelli|
+|22SP|@XinyiXiang, @zhinuoli|
 
 ---
 
