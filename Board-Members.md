@@ -55,6 +55,8 @@ To ensure that all are welcomed at the Mobile Development Club, the RSO shall ma
 |2021/08/07 - 2021/09/01|@ApolloZhu|@ApolloZhu|
 |2021/09/02 - ??|@ApolloZhu|@Lucas-ZX-W|
 
+> Make sure these rotations are also recorded in [2021-2022 Calendar Google Doc](https://docs.google.com/document/d/118NP7-AAfGffuoZ5Z4Km89b6jqSFjFDLgM95ZHDfC6k/edit).
+
 ### Upcoming
 
 |Quarter|Task Manager/Activity Monitor Pair|
