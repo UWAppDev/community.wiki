@@ -63,7 +63,8 @@ The Task Manager and Activity Monitor are Board members responsible to ensure al
 #### Activity Monitor
 
 1. Remind Board members of upcoming once the agenda is ready
-   - Post the finished meeting agenda link in the thread (usually no later than 1 day before the meeting is scheduled)
+   - Post the meeting agenda link in the thread at least 1 day before the meeting
+      - Check-in with the Task Manager to ensure the agenda is done on time
    - Send out a reminder `@Board Member` in the thread...
       - at the time of meeting for online/hybrid ones, or 
       - 10 minutes before the meeting for in-person ones.
