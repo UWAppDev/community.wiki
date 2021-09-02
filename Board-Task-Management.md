@@ -19,7 +19,7 @@ For each task, the Assignee should research and determine the estimated **story 
 |0|Reserved for `Epic`s, as they serve as the parent of many smaller tasks and there's no action required.|
 |1|A very simple task, requires little to no effort.|
 |2|A task that requires some effort, usually completable within a day.|
-|3|A task that may take a day or more (factor in your other usual activities, school work etc.).|
+|3|A task that may take a day or more (factor in your other usual activities, school work, etc.).|
 |5|Require a few (3~5) days of effort and a significant amount of work.|
 |8|Has a lot of uncertainty, and in general should be divided into smaller, more actionable tasks after investigation.|
 
@@ -80,7 +80,7 @@ The Task Manager/Activity Monitor pair rotates every academic quarter. The Task 
 When rotating/switching:
 
 - **Task Manager** responsibilities 1 and 2 are done by the prior Task Manager, and responsibility 3 is done by the upcoming one.
-- **Activity Monitory** responsibility 3 and 4 is done by the prior Activity Monitor, and responsibilities 1 and 2 are done by the upcoming one.
+- **Activity Monitory** responsibilities 3 and 4 are done by the prior Activity Monitor, and responsibilities 1 and 2 are done by the upcoming one.
 
 > It is recommended to serve a role at least 6 weeks consecutively before switching so 
 
