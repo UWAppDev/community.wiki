@@ -50,6 +50,23 @@ conduct outreach in a fashion that suggests that the RSO is "exclusive to people
 To ensure that all are welcomed at the Mobile Development Club, the RSO shall maintain an open, free, and neutral stance on the freedom of expression. RSO meetings and gatherings are expected to follow the rough topics of discussion
 as outlined by the agenda and the material presented. However, no **forceful** attempts shall be made to restrict the will to express of any individual or entity present. 
 
+## Task Manager Inheritance Hierarchy
+
+> For 21AU
+
+1. @ApolloZhu
+2. @Lucas-ZX-W
+
+> For 22WI
+
+3. @personalizedrefrigerator
+4. @SilliJelli
+
+> For 22SP
+
+5. @XinyiXiang
+6. @zhinuoli
+
 ---
 
 <details>
