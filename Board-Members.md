@@ -2,12 +2,14 @@
 
 - @ApolloZhu
    - [Task Manager](https://github.com/UWAppDev/community/wiki/Board-Task-Management#task-manager)
+   - Publicize internal workings on this Wiki 📚
    - Leading Swift Student Challenge Study Group
    - Leading DocC Utils Project
    - Co-leading iOS group project
    - Co-leading iOS/SwiftUI tutorial series
 - @Lucas-ZX-W
    - [Activity Monitor](https://github.com/UWAppDev/community/wiki/Board-Task-Management#activity-monitor)
+   - Primary Contact of the RSO
    - Ensuring members have access to (Apple) app dev resources
    - Co-leading FOSS/FLOSS special interest group
    - Assisting Swift Student Challenge Study Group
