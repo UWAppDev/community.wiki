@@ -71,7 +71,7 @@ The Task Manager and Activity Monitor are Board members responsible to ensure al
 3. Check on Board members (at least weekly) on the progress of tasks
    - Help (finding resources for) identifying/resolving blockers preventing tasks to be done on time
    - Help update Sprint board if outdated, but encourage Board members to update it themselves
-4. Redistribute task or update task cycle if needed
+4. Redistribute task or update task cycle if needed, especially in response to unscheduled Board member peace-out period.
 
 ### Rotations
 
