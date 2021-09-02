@@ -2,7 +2,7 @@ Welcome to the Mobile Development Club Wiki, where you can learn about how every
 
 ## Mission Statement
 
-> To provide a welcoming and inclusive environment where anyone can learn and participate in the idea formulation, design, development, marketing/launching, and the operation of mobile apps + discuss about everything tech. Come to learn, develop, or just talk!
+> To provide a welcoming and inclusive environment where anyone can learn and participate in the idea formulation, design, development, marketing/launching, and the operation of mobile apps + discuss everything tech. Come to learn, develop, or just talk!
 
 ## General
 
@@ -11,5 +11,5 @@ Welcome to the Mobile Development Club Wiki, where you can learn about how every
 
 ## The Board
 
-- [Members](https://github.com/UWAppDev/community/wiki/Board-Members)
+- [Board Members](https://github.com/UWAppDev/community/wiki/Board-Members)
 - [How to: task management](https://github.com/UWAppDev/community/wiki/Board-Task-Management)
