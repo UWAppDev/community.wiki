@@ -71,7 +71,7 @@ The Task Manager and Activity Monitor are Board members responsible to ensure al
 3. Check on Board members (at least weekly) on the progress of tasks
    - Help (finding resources for) identifying/resolving blockers preventing tasks to be done on time
    - Help update Sprint board if outdated, but encourage Board members to update it themselves
-4. Redistribute task or update 
+4. Redistribute task or update task cycle if needed
 
 ### Rotations
 
@@ -80,7 +80,7 @@ The Task Manager/Activity Monitor pair rotates every academic quarter. The Task 
 When rotating/switching:
 
 - **Task Manager** responsibilities 1 and 2 are done by the prior Task Manager, and responsibility 3 is done by the upcoming one.
-- **Activity Monitory** responsibility 3 is done by the prior Activity Monitor, and responsibilities 1 and 2 are done by the upcoming one.
+- **Activity Monitory** responsibility 3 and 4 is done by the prior Activity Monitor, and responsibilities 1 and 2 are done by the upcoming one.
 
 > It is recommended to serve a role at least 6 weeks consecutively before switching so 
 
