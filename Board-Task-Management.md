@@ -1,6 +1,6 @@
 To make sure we deliver impactful results in a timely manager, the Board of UWAppDev uses [organization project boards](https://github.com/orgs/UWAppDev/projects?type=beta) to keep track of tasks. For example, [Sprint](https://github.com/orgs/UWAppDev/projects/4/views/7) is for general RSO management. One Board Member serves as the "Task Manager" and is in charge of overseeing the project boards.
 
-## Fields Explained
+## Project Board Fields Explained
 
 For each task, there is some additional info that assists the Task Manager and the team reach the finish line.
 
@@ -36,3 +36,61 @@ The Assignee may set these 4 fields for the child tasks as they see fit.
 ### Labels
 
 Optionally, the Assignee/Task Manager can add relevant labels to a task (in addition to `Epic`) as desired.
+
+## Task Manager/Activity Monitor
+
+### Responsibilities
+
+The Task Manager and Activity Monitor are Board members responsible to ensure all tasks are done as planned, keeping the Board on track to deliver impactful results in a timely manner.
+
+#### Task Manager
+
+1. Process an ended Board meeting record within 24 hours
+   - Add tasks to the [Sprint](https://github.com/orgs/UWAppDev/projects/4) board
+   - Add unfinished discussion items from the previous Board meeting record to the next Board meeting agenda
+2. Setup upcoming Board meeting
+   - Maintain Google Calendar for Board events and meetings
+      - Make and link the upcoming Board meeting agenda in the calendar invite
+   - Make a thread on Discord in `#board-general` channel for the upcoming Board meeting 
+      - The initial message should include the date, time, duration, and location of the meeting
+      - Thread title should be the meeting date in format `yyyy-MM-dd` (e.g. 2021-12-31 for December 31, 2021)
+3. Add items to discuss in the upcoming Board meeting agenda, and the estimated time required
+   - If the estimated total time is longer than scheduled
+      - Try to restructure the meeting to contain fewer agenda items, and discuss things asynchronously instead
+      - Else, update Google Calendar invite to reflect the new meeting length, and announce the new duration in the thread
+
+#### Activity Monitor
+
+1. Remind Board members of upcoming once the agenda is ready
+   - Post the finished meeting agenda link in the thread (usually no later than 1 day before the meeting is scheduled)
+   - Send out a reminder `@Board Member` in the thread...
+      - at the time of meeting for online/hybrid ones, or 
+      - 10 minutes before the meeting for in-person ones.
+2. Take notes during Board meetings, including the attendance of Board members
+3. Check on Board members (at least weekly) on the progress of tasks
+   - Help (finding resources for) identifying/resolving blockers preventing tasks to be done on time
+   - Help update Sprint board if outdated, but encourage Board members to update it themselves
+4. Redistribute task or update 
+
+### Rotations
+
+The Task Manager/Activity Monitor pair rotates every academic quarter. The Task Manager/Activity Monitor pair for a quarter should decide on who serves which role, and at which week they switch (if any) no later than 2 weeks before a quarter starts.
+
+When rotating/switching:
+
+- **Task Manager** responsibilities 1 and 2 are done by the prior Task Manager, and responsibility 3 is done by the upcoming one.
+- **Activity Monitory** responsibility 3 is done by the prior Activity Monitor, and responsibilities 1 and 2 are done by the upcoming one.
+
+> It is recommended to serve a role at least 6 weeks consecutively before switching so 
+
+#### Unscheduled Peace-out Period
+
+> For a scheduled peace-out period, please follow the normal procedure.
+
+If either the Task Manager or Activity Monitor begins an unscheduled peace-out period, the other one not on peace-out period should become both the Task Manager and the Activity Monitor, then re-distribute the tasks/update task time-span as needed.
+
+If both the Task Manager and the Activity Monitor begin an unscheduled peace-out period, the upcoming Task Manager/Activity Monitor pair becomes the interim Task Manager/Activity Monitor.
+
+Repeat this process until a Task Manager/Activity Monitor is available.
+
+If no Task Manager/Activity Monitor pair is available, 😢.
