@@ -20,7 +20,7 @@
    - Overseeing public announcements of events
    - Maintains Google Calendar for public events
    - Co-leading website design, development, and maintenance
-- @xinyixiang
+- @XinyiXiang
    - Co-leading iOS group project
    - Co-leading iOS/SwiftUI tutorial series
    - Co-leading website design, development, and maintenance
@@ -59,10 +59,10 @@ as outlined by the agenda and the material presented. However, no **forceful** a
 
 ### 2020 - 2021
 
-@ApolloZhu, @fishycs, @Lucas-ZX-W, @personalizedrefrigerator, @SilliJelli, @xinyixiang, @zhinuoli
+@ApolloZhu, @fishycs, @Lucas-ZX-W, @personalizedrefrigerator, @SilliJelli, @XinyiXiang, @zhinuoli
 
 ### 2019 - 2020
 
-@ApolloZhu, @KevinKTong, @Lucas-ZX-W, @personalizedrefrigerator, @xinyixiang
+@ApolloZhu, @KevinKTong, @Lucas-ZX-W, @personalizedrefrigerator, @XinyiXiang
 
 </details>
