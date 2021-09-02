@@ -1,9 +1,8 @@
-> Last updated on Sep 1, 2021.
+> Last updated on Sep 2, 2021.
 
 > Based on [DSC Event Participation Terms](https://gdsc.community.dev/participation-terms/)
 
-
-> Tentative, pending Board approval.
+> Tentative, under Board review.
 
 Thank you for your interest in participating in Mobile Development Club Registered Student Organization (the "RSO") events ("Event(s)").
 
