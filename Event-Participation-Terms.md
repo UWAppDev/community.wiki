@@ -15,7 +15,7 @@ The RSO may change these Terms from time to time. Revised Terms will be posted o
 
 While Events have different purposes, all Event organizers, RSO members, and attendees should maintain a friendly, safe, supportive, and harassment-free environment and follow posted and/or applicable event guidelines, including the [Community Code of Conduct](https://github.com/UWAppDev/community/blob/main/CODE_OF_CONDUCT.md).
 
-Unacceptable behavior will not be tolerated. Anyone engaged in unacceptable behavior may be exited from the RSO, Events, or resources, including future Event participation. Unacceptable behavior may also result in prohibition from registering for or attending future RSO Events.
+Unacceptable behavior(s) will not be tolerated. Anyone engaged in unacceptable behavior(s) may be exited from the RSO, Events, or resources, including future Event participation. Unacceptable behavior may also result in prohibition from registering for or attending future RSO Events.
 
 ## Assumption of Risk
 
@@ -23,7 +23,7 @@ Your participation in and attendance of an Event or any related activities is co
 
 ## Photo, Video and Other Media
 
-Event organizers, RSO members, other Event attendees and/or the RSO may photograph, record (both audio and video), webcast, podcast during an Event. Your image, likeness, voice, statements and other identifying characteristics may be captured and transmitted as a result.  By attending and participating in an Event where such recording is taking place, as well as agreeing to these Terms, you authorize the recording and agree that the RSO may use such recorded content for any purpose without compensation to you.
+Event organizers, RSO members, other Event attendees and/or the RSO may photograph, record (both audio and video), webcast, podcast during an Event. Your image, likeness, voice, statements and other identifying characteristics may be captured and transmitted as a result. By attending and participating in an Event where such recording is taking place, as well as agreeing to these Terms, you authorize the recording and agree that the RSO may use such recorded content for any purpose without compensation to you.
 
 ## Email Settings
 
