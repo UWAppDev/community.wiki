@@ -1,4 +1,4 @@
-To make sure we deliver impactful results in a timely manager, the Board of UWAppDev uses [organization project boards](https://github.com/orgs/UWAppDev/projects?type=beta) to keep track of tasks. For example, [Sprint](https://github.com/orgs/UWAppDev/projects/4/views/7) is for general RSO management. One Board Member serves as the "Task Manager" and is in charge of overseeing the project boards.
+To make sure we deliver impactful results in a timely manager, the Board of UWAppDev uses [organization project boards](https://github.com/orgs/UWAppDev/projects?type=beta) to keep track of tasks. For example, [Sprint](https://github.com/orgs/UWAppDev/projects/4) is for general RSO management. One Board Member serves as the "Task Manager" and is in charge of overseeing the project boards.
 
 ## Project Board Fields Explained
 
@@ -6,9 +6,9 @@ For each task, there is some additional info that assists the Task Manager and t
 
 ### Assignee, Status
 
-A task is created and assigned to an assignee in charge of/leading completing a task. The Assignee should update the Status of the task to accurately reflect the current progress.
+A task is created by the Task Manager and assigned to an assignee in charge of/leading completing a task. The Assignee should update the Status of the task to accurately reflect the current progress.
 
-Each task should generally be broken down into many small and actionable parts. The original task is the `Epic` and should have a TODO list linking to its child tasks. See https://github.com/UWAppDev/Board/issues/12 for an example.
+Each task should generally be broken down into many small and actionable parts. The original task is the `Epic` and should have a **TODO list** with each item linking to one of its child tasks. See https://github.com/UWAppDev/Board/issues/12 for an example.
 
 ### Estimate
 
@@ -31,11 +31,11 @@ In general, milestones correspond to each academic quarter, and all tasks in a m
 
 The Task Manager and the Assignee should discuss and set the Priority, Milestone, and Cycle of `Epic` tasks. If there's a hard deadline for a task, the Due date should also be set and the Task Manager should ensure the task is completed before.
 
-The Assignee may set these 4 fields for the child tasks as they see fit.
+The Assignee may set these 4 fields for the child tasks as they see fit. The Activity Monitor may update these 4 fields with permission of the Assignee, or when the Assignee is on peace-out period.
 
 ### Labels
 
-Optionally, the Assignee/Task Manager can add relevant labels to a task (in addition to `Epic`) as desired.
+Optionally, the Assignee/Task Manager/Activity Monitor can add relevant labels to a task (in addition to `Epic`) as desired.
 
 ## Task Manager/Activity Monitor
 
