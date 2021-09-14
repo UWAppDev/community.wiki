@@ -59,6 +59,7 @@ The Task Manager and Activity Monitor are Board members responsible to ensure al
    - If the estimated total time is longer than scheduled
       - Try to restructure the meeting to contain fewer agenda items, and discuss things asynchronously instead
       - Else, update Google Calendar invite to reflect the new meeting length, and announce the new duration in the thread
+4. Check on the Activity Monitor (at least weekly) on the progress of tasks
 
 #### Activity Monitor
 
@@ -69,7 +70,7 @@ The Task Manager and Activity Monitor are Board members responsible to ensure al
       - at the time of meeting for online/hybrid ones, or 
       - 10 minutes before the meeting for in-person ones.
 2. Take notes during Board meetings, including the attendance of Board members
-3. Check on Board members (at least weekly) on the progress of tasks
+3. Check on the Board members (including the Task Manager, at least weekly) on the progress of tasks
    - Help (finding resources for) identifying/resolving blockers preventing tasks to be done on time
    - Help update Sprint board if outdated, but encourage Board members to update it themselves
 4. Redistribute task or update task cycle if needed, especially in response to unscheduled Board member peace-out period.
@@ -80,7 +81,7 @@ The Task Manager/Activity Monitor pair rotates every academic quarter. The Task 
 
 When rotating/switching:
 
-- **Task Manager** responsibilities 1 and 2 are done by the prior Task Manager, and responsibility 3 is done by the upcoming one.
+- **Task Manager** responsibilities 1, 2, and 4 are done by the prior Task Manager, and responsibility 3 is done by the upcoming one.
 - **Activity Monitory** responsibilities 3 and 4 are done by the prior Activity Monitor, and responsibilities 1 and 2 are done by the upcoming one.
 
 > It is recommended to serve a role at least 6 weeks consecutively before switching so 
