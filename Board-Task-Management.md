@@ -6,7 +6,7 @@ For each task, there is some additional info that assists the Task Manager and t
 
 ### Assignee, Status
 
-A task is created by the Task Manager and assigned to an assignee in charge of/leading completing a task. The Assignee should update the Status of the task to accurately reflect the current progress.
+A task is created by the Task Manager and assigned to an assignee in charge of/leading completing a task. The Assignee should update the Status of the task to accurately reflect the current progress. All issues with Status "Done" should be closed, and vice versa.
 
 Each task should generally be broken down into many small and actionable parts by the Assignee, and the Assignee may add follow-up tasks linked as a child issue.
 
