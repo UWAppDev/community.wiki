@@ -8,7 +8,9 @@ For each task, there is some additional info that assists the Task Manager and t
 
 A task is created by the Task Manager and assigned to an assignee in charge of/leading completing a task. The Assignee should update the Status of the task to accurately reflect the current progress.
 
-Each task should generally be broken down into many small and actionable parts. The original task is the `Epic` and should have a **TODO list** with each item linking to one of its child tasks. See https://github.com/UWAppDev/Board/issues/12 for an example.
+Each task should generally be broken down into many small and actionable parts by the Assignee, and the Assignee may add follow-up tasks linked as a child issue.
+
+The original task is the `Epic` and should have a **TODO list** with each item linking to one of its child tasks. See https://github.com/UWAppDev/Board/issues/12 for an example.
 
 ### Estimate
 
