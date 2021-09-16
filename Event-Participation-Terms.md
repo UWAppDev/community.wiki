@@ -1,8 +1,6 @@
-> Last updated on Sep 2, 2021.
-
-> Based on [DSC Event Participation Terms](https://gdsc.community.dev/participation-terms/)
-
-> Tentative, under Board review.
+```diff
+! Tentative, under Board review.
+```
 
 Thank you for your interest in participating in Mobile Development Club Registered Student Organization (the "RSO") events ("Event(s)").
 
@@ -20,10 +18,14 @@ Unacceptable behavior(s) will not be tolerated. Anyone engaged in unacceptable b
 
 Your participation in and attendance of an Event or any related activities is completely voluntary. To the maximum extent permitted under applicable law, you accept and assume all risks of any and all personal injury or damage to your personal property that you may face while attending an Event or related activities, and waive any claims against the RSO and/or RSO members relating to such risks. 
 
-## Photo, Video and Other Media
+## Photo, Video, and Other Media
 
-Event organizers, RSO members, other Event attendees and/or the RSO may photograph, record (both audio and video), webcast, podcast during an Event. Your image, likeness, voice, statements and other identifying characteristics may be captured and transmitted as a result. By attending and participating in an Event where such recording is taking place, as well as agreeing to these Terms, you authorize the recording and agree that the RSO may use such recorded content for any purpose without compensation to you.
+Event organizers, RSO members, other Event attendees and/or the RSO may photograph, record (both audio and video), webcast, podcast during an Event. Your image, likeness, voice, statements, and other identifying characteristics may be captured and transmitted as a result. By attending and participating in an Event where such recording is taking place, as well as agreeing to these Terms, you authorize the recording and agree that the RSO may use such recorded content for any purpose without compensation to you.
 
 ## Email Settings
 
 By joining an Event you may receive service-related emails regarding your participation in the event and related activities. We will never share your email with 3rd parties.
+
+---
+
+> Based on [DSC Event Participation Terms](https://gdsc.community.dev/participation-terms/) | Last updated on Sep 16, 2021
