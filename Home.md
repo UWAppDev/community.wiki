@@ -14,6 +14,7 @@ Welcome to the Mobile Development Club Wiki, where you can learn about how every
 - [Board Members](https://github.com/UWAppDev/community/wiki/Board-Members)
 - [How to: task management](https://github.com/UWAppDev/community/wiki/Board-Task-Management)
 - [How to: access RSO official accounts](https://github.com/UWAppDev/community/wiki/Access-RSO-Official-Accounts)
+- [How to: reserve space (for free)](https://github.com/UWAppDev/community/wiki/RSO-Room-Reservation)
 
 ## Doomsday Plan
 
