@@ -1,4 +1,4 @@
-> (Not so) fun fact: the RSO has a significant negative balance because we didn't know how to reserve a free room for 12 hours on campus.
+> (Not so) fun fact: the RSO has a significant negative balance because we didn't know how to reserve a free room for 12 hours on campus. We still don't.
 >
 > Also we are looking for someone that can fix the above issue :pray:
 
