@@ -26,4 +26,4 @@ These [rooms](https://www.lib.washington.edu/services/spaces/study) are for **qu
 
 ## Others
 
-- [Department of Astrology](https://depts.washington.edu/astron/department-tools/room-reservations/) –– maybe for NASA Space Apps Challenge?
+- [Department of Astronomy](https://depts.washington.edu/astron/department-tools/room-reservations/) –– maybe for NASA Space Apps Challenge?
