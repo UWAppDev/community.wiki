@@ -40,7 +40,7 @@ We are looking for additional Board Members that can help us with:
 - Photography/event recording/media editing
 - Collaborating with class instructors/other clubs
 
-<# TODO: How to apply #>
+Email appdev@uw.edu or talk to a `@Board Member` on Discord, we’ll reply with application information.
 
 ## Responsibilities and Expectations
 
