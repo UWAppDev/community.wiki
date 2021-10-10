@@ -1,7 +1,3 @@
-```diff
-! Tentative, under Board review.
-```
-
 Thank you for your interest in participating in Mobile Development Club (the "RSO")'s events ("Event(s)").
 
 Please read these Event Participation terms (the “Terms”) carefully because they are the agreement between you and the RSO. By joining the Discord server of the RSO or participating in any of the Events, you confirm that you understand and agree to these Terms.
@@ -28,4 +24,4 @@ By joining an Event you may receive service-related emails regarding your partic
 
 ---
 
-> Based on [DSC Event Participation Terms](https://gdsc.community.dev/participation-terms/) | Last updated on Sep 16, 2021
+> Based on [DSC Event Participation Terms](https://gdsc.community.dev/participation-terms/)
