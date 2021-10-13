@@ -27,10 +27,16 @@
    - Co-leading iOS/SwiftUI tutorial series
    - Co-leading website design, development, and maintenance
    - Assisting Swift Student Challenge Study Group
-   - ***(Temporary)*** overseeing recorded video editing and releases
 - @zhinuoli
    - Leading Android group project
    - Leading collaboration with CodePath instructors at UW for Android course
+
+### Tentative/Temporary
+
+- @ApolloZhu
+   - Admit HuskyLink join requests
+- @XinyiXiang
+   - Overseeing recorded video editing and releases
 
 ## Join Us!
 
