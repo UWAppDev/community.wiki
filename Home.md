@@ -8,13 +8,15 @@ Welcome to the Mobile Development Club Wiki, where you can learn about how every
 
 - [Community Code of Conduct](https://github.com/UWAppDev/community/blob/main/CODE_OF_CONDUCT.md)
 - [Event Participation Terms](https://github.com/UWAppDev/community/wiki/Event-Participation-Terms)
+- [How to: join the RSO](https://github.com/UWAppDev/community/wiki/Roster-Management#how-to-join)
 
 ## The Board
 
 - [Board Members](https://github.com/UWAppDev/community/wiki/Board-Members)
-- [How to: task management](https://github.com/UWAppDev/community/wiki/Board-Task-Management)
 - [How to: access RSO official accounts](https://github.com/UWAppDev/community/wiki/Access-RSO-Official-Accounts)
+- [How to: manage roster and email list](https://github.com/UWAppDev/community/wiki/Roster-Management#maintenance)
 - [How to: reserve space (for free)](https://github.com/UWAppDev/community/wiki/RSO-Room-Reservation)
+- [How to: task management](https://github.com/UWAppDev/community/wiki/Board-Task-Management)
 
 ## Doomsday Plan
 
