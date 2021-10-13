@@ -7,6 +7,7 @@
    - Leading DocC Utils Project
    - Co-leading iOS group project
    - Co-leading iOS/SwiftUI tutorial series
+   - Monitor and respond to appdev@uw.edu
 - @Lucas-ZX-W
    - [Activity Monitor](https://github.com/UWAppDev/community/wiki/Board-Task-Management#activity-monitor)
    - Primary Contact of the RSO
