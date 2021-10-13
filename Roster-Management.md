@@ -11,7 +11,7 @@ There are types of "membership" statuses:
 2. **Mailing list only**, or want to re-subscribe to the mailing list
    - [ ] Request to be on the mailing list with [this Form](https://eepurl.com/gLd1Fz).
 
-## How to Update
+## Maintenance
 
 > This section is for Board Members
 
