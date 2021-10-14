@@ -2,6 +2,12 @@
 >
 > Also we are looking for someone that can join the Board and fix the current financial situation :pray:
 
+```diff
+- Important: 
+
+Carefully review the room capacity and other restrictions to ensure we can reserve the room for the intended purpose.
+```
+
 | Overview                                                     | Campus Location                                             | Request                                                      | Room Listing                                                 | Availability                                                 | Free Time                          | Charges                                                      | Restrictions                                                 |
 | ------------------------------------------------------------ | ----------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | [HCDE](https://www.hcde.washington.edu/myhcde/rooms)         | Sieg Hall                                                   | [Reserve HCDE room](https://www.hcde.washington.edu/myhcde/rooms/scheduler) at least 2 days in advance | [Rooms](https://www.hcde.washington.edu/myhcde/rooms)        | [HCDE Rooms](https://www.hcde.washington.edu/myhcde/rooms/scheduler) | shortest possible, up to 4 hours   | N/A                                                          | Contact [hcdehelp@uw.edu](mailto:hcdehelp@uw.edu) or visit main office (Sieg 428) during office hours to make urgent reservations. Rooms shared with ECE require CoE/HCDE/ECE status. |
