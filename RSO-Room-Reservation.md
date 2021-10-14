@@ -5,7 +5,7 @@
 ```diff
 - Important: 
 
-Carefully review the room capacity and other restrictions to ensure we can reserve the room for the intended purpose.
+Carefully review the room capacity and other restrictions.
 ```
 
 | Overview                                                     | Campus Location                                             | Request                                                      | Room Listing                                                 | Availability                                                 | Free Time                          | Charges                                                      | Restrictions                                                 |
