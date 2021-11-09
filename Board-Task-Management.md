@@ -1,4 +1,4 @@
-To make sure we deliver impactful results in a timely manager, the Board of UWAppDev uses [organization project boards](https://github.com/orgs/UWAppDev/projects?type=beta) to keep track of tasks. For example, [Sprint](https://github.com/orgs/UWAppDev/projects/4) is for general RSO management. One Board Member serves as the "Task Manager" and is in charge of overseeing the project boards.
+To make sure we deliver impactful results in a timely manager, the Board of App Development Club @ UW uses [organization project boards](https://github.com/orgs/UWAppDev/projects?type=beta) to keep track of tasks. For example, [Sprint](https://github.com/orgs/UWAppDev/projects/4) is for general RSO management. One Board Member serves as the "Task Manager" and is in charge of overseeing the project boards.
 
 ## Project Board Fields Explained
 
