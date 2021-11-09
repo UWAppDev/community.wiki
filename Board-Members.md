@@ -9,14 +9,13 @@
    - Co-leading iOS/SwiftUI tutorial series
    - Monitor and respond to appdev@uw.edu
 - @Lucas-ZX-W
-   - [Activity Monitor](https://github.com/UWAppDev/community/wiki/Board-Task-Management#activity-monitor)???
+   - [Activity Monitor](https://github.com/UWAppDev/community/wiki/Board-Task-Management#activity-monitor)
    - Primary Contact of the RSO
    - Ensuring members have access to (Apple) app dev resources
-   - Co-leading FOSS/FLOSS special interest group
    - Assisting Swift Student Challenge Study Group
+   - KDE Connect iOS open source project
 - @personalizedrefrigerator
-   - ***(Needs confirmation)*** overseeing Flutter group project
-   - Co-leading FOSS/FLOSS special interest group
+   - member at large
 - @SilliJelli
    - Overseeing designs of RSO-wide visuals
    - Overseeing public announcements of events
