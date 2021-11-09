@@ -1,4 +1,4 @@
-Thank you for your interest in participating in Mobile Development Club (the "RSO")'s events ("Event(s)").
+Thank you for your interest in participating in App Development Club (the "RSO")'s events ("Event(s)").
 
 Please read these Event Participation terms (the “Terms”) carefully because they are the agreement between you and the RSO. By joining the Discord server of the RSO or participating in any of the Events, you confirm that you understand and agree to these Terms.
 
