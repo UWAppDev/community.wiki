@@ -21,26 +21,21 @@
    - Overseeing public announcements of events
    - Maintains Google Calendar for public events
    - Co-leading website design, development, and maintenance
-- @XinyiXiang
-   - Co-leading iOS group project
-   - Co-leading iOS/SwiftUI tutorial series
-   - Co-leading website design, development, and maintenance
-   - Assisting Swift Student Challenge Study Group
-- @zhinuoli
-   - Leading Android group project
-   - Leading collaboration with CodePath instructors at UW for Android course
 
 ### Tentative/Temporary
 
-- @ApolloZhu
-   - Admit HuskyLink join requests
+#### On Break
+
 - @XinyiXiang
-   - Overseeing recorded video editing and releases
+- @zhinuoli
+   - Admit HuskyLink join requests
+   - Sharing events on social media platforms (HuskyLink, etc.)
 
 ## Join Us!
 
 We are looking for additional Board Members that can help us with:
 
+- Android development instructor/project lead
 - Accounting/finances/fundraising
 - Community engagement/management
 - Photography/event recording/media editing
