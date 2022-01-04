@@ -1,7 +1,7 @@
 > The lists are case-insensitively sorted alphabetically by GitHub handle.
 
 - @ApolloZhu
-   - [Task Manager](https://github.com/UWAppDev/community/wiki/Board-Task-Management#task-manager)
+   - [Task Manager](https://github.com/UWAppDev/community/wiki/Board-Task-Management#task-manager) and [Activity Monitor](https://github.com/UWAppDev/community/wiki/Board-Task-Management#activity-monitor)
    - Publicize internal workings on this Wiki 📚
    - Leading Swift Student Challenge Study Group
    - Leading DocC Utils Project
@@ -9,7 +9,6 @@
    - Co-leading iOS/SwiftUI tutorial series
    - Monitor and respond to appdev@uw.edu
 - @Lucas-ZX-W
-   - [Activity Monitor](https://github.com/UWAppDev/community/wiki/Board-Task-Management#activity-monitor)
    - Primary Contact of the RSO
    - Ensuring members have access to (Apple) app dev resources
    - Assisting Swift Student Challenge Study Group
