@@ -53,7 +53,8 @@ To ensure that all are welcomed at the App Development Club, the RSO shall maint
 
 |Date|[Task Manager](https://github.com/UWAppDev/community/wiki/Board-Task-Management#task-manager)|[Activity Monitor](https://github.com/UWAppDev/community/wiki/Board-Task-Management#activity-monitor)|
 |--:|:--:|:--:|
-|2021/08/07 - 2021/09/??|@ApolloZhu|@ApolloZhu|
+|2021/08/07 - 2022/01/14|@ApolloZhu|@ApolloZhu|
+|||
 
 > Make sure these rotations are also recorded in [2021-2022 Calendar Google Doc](https://docs.google.com/document/d/118NP7-AAfGffuoZ5Z4Km89b6jqSFjFDLgM95ZHDfC6k/edit).
 
@@ -61,9 +62,8 @@ To ensure that all are welcomed at the App Development Club, the RSO shall maint
 
 |Quarter|Task Manager/Activity Monitor Pair|
 |--:|--|
-|22AU|@ApolloZhu, @Lucas-ZX-W|
-|22WI|@personalizedrefrigerator, @SilliJelli|
-|22SP|@XinyiXiang, @zhinuoli|
+|22WI|@personalizedrefrigerator, @Lucas-ZX-W |
+|22SP|@SilliJelli, ???|
 
 ---
 
