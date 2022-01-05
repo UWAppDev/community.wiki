@@ -1,4 +1,4 @@
-> The lists are case-insensitively sorted alphabetically by GitHub handle.
+> The list of current Board Members is case-insensitively sorted alphabetically by GitHub handle.
 
 - @ApolloZhu
    - [Task Manager](https://github.com/UWAppDev/community/wiki/Board-Task-Management#task-manager) and [Activity Monitor](https://github.com/UWAppDev/community/wiki/Board-Task-Management#activity-monitor)
@@ -40,7 +40,7 @@ We are looking for additional Board Members that can help us with:
 - Photography/event recording/media editing
 - Collaborating with class instructors/other clubs
 
-Email appdev@uw.edu or talk to a `@Board Member` on Discord, we’ll reply with application information.
+Please fill out [this Google Form](https://forms.gle/SAMLcdrxWAGcQcqp6) (UW sign-in required) if you are interested. Have any questions or concerns? Email appdev@uw.edu or talk to a `@Board Member` on Discord.
 
 ## Responsibilities and Expectations
 
